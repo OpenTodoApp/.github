@@ -1,92 +1,99 @@
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/brand/png/lockup-on-dark-852x192.png">
+    <img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/brand/png/lockup-on-light-852x192.png" width="300" alt="OpenTodo">
+  </picture>
+</h1>
+
+<p align="center"><strong>Plan your day without renting your to-do list.</strong><br>
+A free, open-source task manager you run on your own server or have hosted for you. It works on your phone and your computer, even offline, shares lists with your family or your team, and keeps your data with you.</p>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/web/public/pwa-192.png" width="96" height="96" alt="OpenTodo logo">
+  <a href="https://demo.open-todo.app"><strong>Try the demo</strong></a> ·
+  <a href="https://open-todo.app/get/"><strong>Get OpenTodo</strong></a> ·
+  <a href="https://open-todo.app/docs/"><strong>Docs</strong></a> ·
+  <a href="https://open-todo.app"><strong>Website</strong></a>
 </p>
 
-<h1 align="center">OpenTodo</h1>
-
-<p align="center"><strong>Your tasks, your server.</strong><br>
-An open-source, local-first task manager you host yourself: everything you expect from a commercial task app, without the subscription or the lock-in.</p>
-
 <p align="center">
-  <a href="https://github.com/OpenTodoApp/OpenTodo/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/OpenTodoApp/OpenTodo?style=flat&logo=github&label=stars&color=f5c518"></a>
-  <a href="https://github.com/OpenTodoApp/OpenTodo/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/OpenTodoApp/OpenTodo?sort=semver&color=10b981"></a>
-  <a href="https://github.com/OpenTodoApp/OpenTodo/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/OpenTodoApp/OpenTodo/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/OpenTodoApp/OpenTodo/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/OpenTodoApp/OpenTodo?logo=github"></a>
+  <a href="https://github.com/OpenTodoApp/OpenTodo/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/OpenTodoApp/OpenTodo?sort=semver"></a>
   <a href="https://github.com/OpenTodoApp/OpenTodo/blob/main/LICENSE"><img alt="License: AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-blue"></a>
-  <img alt="Docker image under 25 MB" src="https://img.shields.io/badge/docker-%3C%2025%20MB-2496ED?logo=docker&logoColor=white">
   <img alt="Works offline" src="https://img.shields.io/badge/works-offline-6366f1">
   <img alt="No telemetry" src="https://img.shields.io/badge/telemetry-none-64748b">
 </p>
 
 <p align="center">
-  <a href="https://demo.open-todo.app"><strong>Try the demo</strong></a> (no sign-up) ·
-  <a href="https://open-todo.app/docs/"><strong>Docs</strong></a> ·
-  <a href="https://open-todo.app"><strong>Website</strong></a> ·
-  <a href="https://github.com/OpenTodoApp/OpenTodo/releases/latest"><strong>Download</strong></a>
+  <a href="https://github.com/sponsors/pixari"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
+  <a href="https://buymeacoffee.com/pixari"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
+  <a href="https://discord.gg/mmSsuCRduD"><img alt="Join the Discord" src="https://img.shields.io/badge/Join%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/today-dark.webp">
-    <img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/today-light.webp" width="820" alt="OpenTodo's Today view: overdue tasks, today's tasks with times, projects and labels, and a sidebar with favourites and projects">
-  </picture>
+  <img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/screenshots/demo.gif" width="820" alt="Quick add in plain language with date, priority and project chips, a card moved across a project board, then a task added offline that syncs on reconnect">
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="72%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/week-dark.webp">
-        <img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/week-light.webp" alt="The Week calendar with tasks placed as time blocks">
-      </picture>
-      <br><sub><b>Plan your week</b>: drag tasks into time blocks, next to your own calendar</sub>
-    </td>
-    <td align="center" width="28%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/mobile-today-dark.webp">
-        <img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/mobile-today-light.webp" alt="Today on a phone">
-      </picture>
-      <br><sub><b>On your phone</b>: Android app and installable web app</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://apps.apple.com/us/app/opentodo/id6832200428"><img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/badges/app-store.svg" height="40" alt="Download on the App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=app.opentodo"><img src="https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/images/badges/google-play.svg" height="40" alt="Get it on Google Play"></a>
+</p>
 
 ### What you get
 
-- **Today, Upcoming, projects, sections, labels and saved filters**, with natural-language quick add (`tomorrow 9am #work p1`)
-- **Reminders**, recurring tasks, deadlines, habits with streaks and time tracking
-- **A time-blocking calendar** with **two-way calendar sync** (Google, iCloud, Fastmail, Nextcloud, any CalDAV)
-- **Shared projects** for your family or team, with comments and activity
-- **Works offline** and syncs every device; optional **end-to-end encryption**
-- **Open standards**: CalDAV for Apple Reminders and Thunderbird, a REST API, the `ot` CLI, an Obsidian vault sync, an MCP server for AI assistants, webhooks, n8n and Home Assistant
-- **One small container** with SQLite. No telemetry, no third-party calls by default
-
-### Run it
+- **Quick add the way you say it** (`Call Sarah next Wed 3pm #work p1`), voice, the share sheet, a browser extension and email
+- **Today, Upcoming and a time-blocking calendar**, with two-way calendar sync over CalDAV
+- **Projects as a list, a board or a timeline**, shared with your family or your team
+- **Notes** beside your tasks: a Stream, voice notes, writing together, and any line becomes a task
+- **Habits, goals and Focus** with Pomodoro and time tracking
+- **Works offline** on every device and syncs when it is back; optional **end-to-end encryption**
+- **Open standards**: a REST API, the `ot` CLI, CalDAV, webhooks and an MCP server for AI assistants
+- **One small binary or container** with SQLite. No telemetry, no paid tier
 
 ```bash
 docker run -d -p 8080:8080 -v opentodo-data:/data ghcr.io/opentodoapp/opentodo:stable
 ```
 
-Open http://localhost:8080 and create your account. One-click installs for Umbrel, CasaOS, TrueNAS, Unraid, Coolify, Dokploy, Home Assistant and more are in the [self-hosting docs](https://open-todo.app/docs/).
+Open http://localhost:8080 and create your account. Hosted on [PikaPods](https://www.pikapods.com/apps/opentodo), or on Unraid, Home Assistant, Kubernetes and more: see the [self-hosting handbook](https://open-todo.app/docs/).
+
+### ✨ OpenTodo Family
+
+**[OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily)** is a simple app for the people you live with, on a workspace of your own OpenTodo server: what is yours today and what anyone could take, a shopping list sorted by aisle, shared or private lists, and a tablet in the kitchen that shows when a chore is done. Early work: [try the demo](https://demo-family.open-todo.app), where nothing leaves your browser.
+
+### Companion apps
+
+Made by people who use OpenTodo, on its API ([all community apps](https://open-todo.app/get/community/)):
+
+- **[Dayline](https://open-todo.app/get/community/dayline/)**: a native task app for iPhone, Mac and Apple Watch
+- **[DoFlow](https://open-todo.app/get/community/doflow/)**: a calm to-do list for Android, Wear OS and Windows
+- **[Odot](https://open-todo.app/get/community/odot/)**: an offline-first Android app
+- **[Buddy for OpenTodo](https://open-todo.app/get/community/buddy/)**: a keyboard-first desktop companion for macOS, Windows and Linux
+- **[otclip](https://open-todo.app/get/community/otclip/)**: OpenTodo in your terminal
+
+### Themes
+
+Fourteen built-in themes from editor palettes such as Solarized, Gruvbox, Catppuccin, Nord and Dracula, a theme editor in Settings, and a **[gallery of community themes](https://open-todo.app/themes/)** you open in one click. Add yours in [OpenTodoApp/themes](https://github.com/OpenTodoApp/themes).
 
 ### Repositories
 
-| | Repository | What it is |
-|---|---|---|
-| 🗂️ | [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | The app: Go server with SQLite, web app, Android app, `ot` CLI and browser extension |
-| 🌐 | [OpenTodoWebsite](https://github.com/OpenTodoApp/OpenTodoWebsite) | [open-todo.app](https://open-todo.app) and its documentation |
-| 🏠 | [opentodo-homeassistant](https://github.com/OpenTodoApp/opentodo-homeassistant) | Home Assistant integration (HACS): to-do lists, counts, calendar and events |
-| 📦 | [opentodo-homeassistant-addons](https://github.com/OpenTodoApp/opentodo-homeassistant-addons) | Home Assistant add-on: run OpenTodo on Home Assistant OS |
-| 🔁 | [n8n-nodes-opentodo](https://github.com/OpenTodoApp/n8n-nodes-opentodo) | n8n nodes and a signed webhook trigger |
-| 🤖 | [opentodo-claude](https://github.com/OpenTodoApp/opentodo-claude) | Skills and the MCP server for Claude Code |
-| 🧩 | [opentodo-runtipi](https://github.com/OpenTodoApp/opentodo-runtipi) · [opentodo-unraid](https://github.com/OpenTodoApp/opentodo-unraid) | App store templates for Runtipi and Unraid |
+| Repository | What it is |
+|---|---|
+| [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | The app: Go server with SQLite, web app, iPhone and Android apps, `ot` CLI and browser extension |
+| [OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily) | The app for the people you live with |
+| [themes](https://github.com/OpenTodoApp/themes) | The community theme gallery |
+| [OpenTodoWebsite](https://github.com/OpenTodoApp/OpenTodoWebsite) | [open-todo.app](https://open-todo.app) and its documentation |
+| [obsidian-opentodo](https://github.com/OpenTodoApp/obsidian-opentodo) | The Obsidian plugin |
+| [opentodo-homeassistant](https://github.com/OpenTodoApp/opentodo-homeassistant) · [add-ons](https://github.com/OpenTodoApp/opentodo-homeassistant-addons) | Home Assistant integration, and OpenTodo as a Home Assistant add-on |
+| [n8n-nodes-opentodo](https://github.com/OpenTodoApp/n8n-nodes-opentodo) | n8n nodes and a signed webhook trigger |
+| [opentodo-claude](https://github.com/OpenTodoApp/opentodo-claude) | Skills and the MCP server for Claude Code |
+| [opentodo-runtipi](https://github.com/OpenTodoApp/opentodo-runtipi) · [opentodo-unraid](https://github.com/OpenTodoApp/opentodo-unraid) | App store templates for Runtipi and Unraid |
 
-### Support the project
+### Join us
 
-OpenTodo is free and built in the open. If it's useful to you, a ⭐ on [the main repository](https://github.com/OpenTodoApp/OpenTodo) helps other people find it, and sponsoring keeps it going.
+**Come and say hello on [Discord](https://discord.gg/mmSsuCRduD)**: ask for help, show what you built and tell us what to make next. Bug reports and ideas go in [issues](https://github.com/OpenTodoApp/OpenTodo/issues) and [Discussions](https://github.com/OpenTodoApp/OpenTodo/discussions); code starts with [CONTRIBUTING.md](https://github.com/OpenTodoApp/OpenTodo/blob/main/CONTRIBUTING.md).
+
+OpenTodo is free and made in the open. If it helps you, a ⭐ on [the main repository](https://github.com/OpenTodoApp/OpenTodo) helps other people find it, and either button keeps it going:
 
 <p>
-  <a href="https://github.com/sponsors/pixari"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
+  <a href="https://github.com/sponsors/pixari"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
   <a href="https://buymeacoffee.com/pixari"><img alt="Buy me a coffee" src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black"></a>
 </p>
-
-Bug reports, ideas and pull requests are welcome: start with [CONTRIBUTING.md](https://github.com/OpenTodoApp/OpenTodo/blob/main/CONTRIBUTING.md). Security issues go through [SECURITY.md](https://github.com/OpenTodoApp/OpenTodo/blob/main/SECURITY.md).
