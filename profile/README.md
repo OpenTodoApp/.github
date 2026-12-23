@@ -57,7 +57,7 @@ Open http://localhost:8080 and create your account. Hosted on [PikaPods](https:/
 
 ### ✨ OpenTodo Family
 
-**[OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily)** is a simple app for the people you live with, on a workspace of your own OpenTodo server: what is yours today and what anyone could take, a shopping list sorted by aisle, shared or private lists, and a tablet in the kitchen that shows when a chore is done. Early work: [try the demo](https://demo-family.open-todo.app), where nothing leaves your browser.
+**[OpenTodo Family](https://github.com/OpenTodoApp/OpenTodoFamily)** is a simple app for the people you live with, on a workspace of your own OpenTodo server: what is yours today and what anyone could take, a shopping list sorted by aisle, shared or private lists, and a tablet in the kitchen that shows when a chore is done. Early work: [try the demo](https://demo-family.open-todo.app), where nothing leaves your browser.
 
 ### Companion apps
 
@@ -78,7 +78,7 @@ Fourteen built-in themes from editor palettes such as Solarized, Gruvbox, Catppu
 | Repository | What it is |
 |---|---|
 | [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | The app: Go server with SQLite, web app, iPhone and Android apps, `ot` CLI and browser extension |
-| [OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily) | The app for the people you live with |
+| [OpenTodo Family](https://github.com/OpenTodoApp/OpenTodoFamily) | The app for the people you live with |
 | [themes](https://github.com/OpenTodoApp/themes) | The community theme gallery |
 | [OpenTodoWebsite](https://github.com/OpenTodoApp/OpenTodoWebsite) | [open-todo.app](https://open-todo.app) and its documentation |
 | [obsidian-opentodo](https://github.com/OpenTodoApp/obsidian-opentodo) | The Obsidian plugin |
