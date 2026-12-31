@@ -61,6 +61,8 @@ Open http://localhost:8080 and create your account. Hosted on [PikaPods](https:/
 
 **[OpenTodo Read](https://github.com/OpenTodoApp/OpenTodoRead)** is a reader for what you follow: feeds, blogs, newsletters and podcasts, fetched by your own server and read as a list or a newspaper. Five a day can be chosen for you, by what you usually open or by an AI you bring. With OpenTodo, what you put off to read can become a task. Early work too: [try the demo](https://demo-read.open-todo.app).
 
+**[OpenTodo Wall](https://github.com/OpenTodoApp/OpenTodoWall)** is a wall for what belongs together: pictures, notes, links, colours and drawings side by side, and walls inside walls. With OpenTodo, a task can hang on a wall; with Read, so can what you kept. The newest of the four, with no release yet: [try the demo](https://demo-wall.open-todo.app).
+
 ### Companion apps
 
 Made by people who use OpenTodo, on its API ([all community apps](https://open-todo.app/get/community/)):
@@ -82,6 +84,7 @@ Fourteen built-in themes from editor palettes such as Solarized, Gruvbox, Catppu
 | [**OpenTodo**](https://github.com/OpenTodoApp/OpenTodo) | The app: Go server with SQLite, web app, iPhone and Android apps, `ot` CLI and browser extension |
 | [OpenTodo Family](https://github.com/OpenTodoApp/OpenTodoFamily) | The app for the people you live with |
 | [OpenTodo Read](https://github.com/OpenTodoApp/OpenTodoRead) | The reader for what you follow |
+| [OpenTodo Wall](https://github.com/OpenTodoApp/OpenTodoWall) | The wall for what belongs together |
 | [themes](https://github.com/OpenTodoApp/themes) | The community theme gallery |
 | [OpenTodoWebsite](https://github.com/OpenTodoApp/OpenTodoWebsite) | [open-todo.app](https://open-todo.app) and its documentation |
 | [OpenTodoFamilyWebsite](https://github.com/OpenTodoApp/OpenTodoFamilyWebsite) · [OpenTodoReadWebsite](https://github.com/OpenTodoApp/OpenTodoReadWebsite) | [family.open-todo.app](https://family.open-todo.app) and [read.open-todo.app](https://read.open-todo.app) |
